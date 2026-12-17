@@ -8,20 +8,20 @@
 
 ---
 
-## 1. Actualización de Estimación de Horas (34.5 Horas Cronológicas)
+## 1. Actualización de Estimación de Horas (36 Horas Cronológicas)
 
-Debido a la incorporación de la **implementación técnica Beta de automatización de atención al cliente** (integración de WhatsApp Business + n8n + API de Gemini + registro de prospectos) y del **taller práctico de Diseño Web con IA** para alumnos de *Operador de Computadoras*, se establece una estimación detallada de **34.5 horas cronológicas**.
+Debido a la incorporación de la **implementación técnica Beta de automatización de atención al cliente** (integración de WhatsApp Business + n8n + API de Gemini + registro de prospectos) y del **taller práctico de Diseño Web con IA** para alumnos de *Operador de Computadoras*, se establece una estimación detallada de **36 horas cronológicas**.
 
 | Bloque | Horas | Justificación |
 | :--- | :---: | :--- |
 | **Diagnóstico, coordinación y levantamiento de información** | **3 h** | Reunión con Dirección/Gerencia, recopilación de brochures, costos, horarios de carreras y definición de flujos de atención. |
-| **Ingeniería e implementación Beta (Automatización WhatsApp)** | **10 h** | Configuración de Meta/WhatsApp Cloud API, servidor/instancia n8n, prompt engineering con API de Gemini, base de prospectos y pruebas de estrés. |
+| **Ingeniería e implementación Beta (Automatización WhatsApp)** | **11.5 h** | Configuración de Meta/WhatsApp Cloud API, servidor/instancia n8n, prompt engineering con API de Gemini, memoria de chat, base de prospectos y pruebas de estrés. |
 | **Preparación de material didáctico** | **6 h** | Guías de Marketing con IA, Manual de Ciberseguridad y material práctico de Diseño Web con IA para estudiantes. |
 | **Capacitación al Personal Administrativo** | **4 h** | 4 sesiones de 1 h *(propuesta tentativa: **6:00 p. m. – 7:00 p. m.** — Marketing con IA, Ciberseguridad y manejo del flujo automatizado/CRM)*. |
 | **Despliegue Beta y marcha blanca en oficina** | **4 h** | Monitoreo en vivo con clientes reales, ajuste de respuestas de la IA y soporte en puesto de trabajo. |
 | **Capacitación a Alumnos (*Operador de Computadoras*)** | **4.5 h** | 3 sesiones prácticas de **1.5 h (1 hora y media)** c/u según el ciclo de vida web: **Planificación, Desarrollo y Despliegue** *(horario por confirmar con Gerencia)*. |
 | **Evaluación, entrega formal e informe final** | **3 h** | Encuestas de satisfacción, entrega de accesos/manuales, acta de cierre e informe final. |
-| **TOTAL ESTIMADO** | **34.5 h** | |
+| **TOTAL ESTIMADO** | **36 h** | |
 
 ---
 
@@ -35,9 +35,9 @@ Debido a la incorporación de la **implementación técnica Beta de automatizaci
 | **Mar 22 dic 2026** | **Fase 1: Diagnóstico Técnico**                               | Auditoría básica de cuentas digitales (Facebook, WhatsApp Business, correos) y levantamiento de preguntas frecuentes de admisión.                                                                    |  **1 h**  | Pawel / William         |
 | **Mié 23 dic 2026** | **Fase 2: Arquitectura Beta**                                 | Creación de cuentas/accesos (Google Cloud / AI Studio para API de Gemini, Meta for Developers para WhatsApp Cloud API, instancia n8n y hoja de registro).                                            |  **3 h**  | Nelson / William        |
 | **Jue 24 dic 2026** | **Fase 2: Material Didáctico**                                | Elaboración de la *Guía de Marketing Educativo con IA* (prompts por carrera) y *Manual de Ciberseguridad*.                                                                                           |  **3 h**  | William / Pawel         |
-| **Lun 28 dic 2026** | **Fase 2: Desarrollo Flujo n8n**                              | Construcción del flujo en n8n: recepción de webhook WhatsApp -> consulta de catálogo del CETPRO -> respuesta con API de Gemini -> registro de prospecto en Google Sheets/Supabase.                   |  **4 h**  | Nelson / Todo el equipo |
+| **Lun 28 dic 2026** | **Fase 2: Desarrollo Flujo n8n**                              | Construcción del flujo en n8n: recepción de webhook WhatsApp -> consulta de catálogo del CETPRO -> memoria de conversación -> respuesta con API de Gemini -> registro de prospecto en Google Sheets/Supabase. |  **5 h**  | Nelson / Todo el equipo |
 | **Mar 29 dic 2026** | **Fase 2: Pruebas y Material Web**                            | Pruebas de conversación, manejo de derivación a secretaria humana y preparación de guías del taller *Diseño Web con IA* para alumnos.                                                                |  **3 h**  | Todo el equipo          |
-| **Mié 30 dic 2026** | **Fase 2: Ajuste Final Beta**                                 | Pulido de prompts del bot (tono institucional, prevención de alucinaciones/datos falsos) y pruebas de seguridad de credenciales.                                                                     |  **3 h**  | Nelson / Pawel          |
+| **Mié 30 dic 2026** | **Fase 2: Ajuste Final Beta**                                 | Pulido de prompts del bot (tono institucional, prevención de alucinaciones/datos falsos) y pruebas de seguridad de credenciales.                                                                     | **3.5 h** | Nelson / Pawel          |
 | **Lun 04 ene 2027** | **Fase 3: Capacitación Personal (S1)** *(Propuesta 6:00–7:00 p. m.)* | *IA en Marketing I:* Creación de copys para Facebook/TikTok, calendario de contenidos y respuestas rápidas por carrera. | **1 h** | William |
 | **Mar 05 ene 2027** | **Fase 3: Capacitación Personal (S2)** *(Propuesta 6:00–7:00 p. m.)* | *IA en Marketing II:* Diseño de flyers con Canva/IA y guiones + edición de video corto para Reels/TikTok. | **1 h** | William |
 | **Mié 06 ene 2027** | **Fase 3: Capacitación Personal (S3)** *(Propuesta 6:00–7:00 p. m.)* | *Ciberseguridad y Buenas Prácticas:* 2FA, contraseñas, detección de phishing/Yape falso, privacidad al usar IA y backups. | **1 h** | Pawel |
@@ -47,7 +47,7 @@ Debido a la incorporación de la **implementación técnica Beta de automatizaci
 | **Mar 12 ene 2027** | **Fase 5: Taller Alumnos (S2 — Desarrollo)** *(Horario por definir)* | *Ciclo de Vida Web — Desarrollo:* Generación y ajuste de HTML/CSS asistido por IA, diseño responsivo, imágenes con Canva/IA e integración de botón WhatsApp y formulario. | **1.5 h** | Todo el equipo |
 | **Mié 13 ene 2027** | **Fase 5: Taller Alumnos (S3 — Despliegue)** *(Horario por definir)* | *Ciclo de Vida Web — Despliegue:* Pruebas en PC/celular, optimización y seguridad básica, publicación gratuita en vivo (GitHub Pages / Netlify) y presentación final. | **1.5 h** | Todo el equipo |
 | **Jue 14 ene 2027** | **Fase 6: Cierre y Evaluación** | Aplicación de encuestas, entrega de manuales, credenciales documentadas e informe final a Dirección. | **3 h** | Todo el equipo |
-| **TOTAL** | | | **34.5 h** | |
+| **TOTAL** | | | **36 h** | |
 
 ---
 

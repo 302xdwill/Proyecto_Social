@@ -10,7 +10,7 @@ Proyecto de Apoyo Social y Transferencia Tecnológica desarrollado para el **CET
 * **Director:** Fredy Yanqui Charca
 * **Universidad:** Universidad Peruana Unión — Ingeniería de Sistemas
 * **Inicio Programado:** Lunes 21 de diciembre de 2026
-* **Duración Estimada:** 34.5 horas cronológicas
+* **Duración Estimada:** 36 horas cronológicas
 
 ### Equipo Ejecutor
 * **William David Ortiz Mamani**

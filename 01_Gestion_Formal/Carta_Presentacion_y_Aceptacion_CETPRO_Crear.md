@@ -24,7 +24,7 @@ Habiendo recibido la grata aceptación preliminar de nuestra propuesta por parte
 > **"Fortalecimiento Digital, Marketing con Inteligencia Artificial, Ciberseguridad y Automatización para CETPRO CREAR"**
 
 ### Alcance del Proyecto
-Con fecha de inicio propuesta para el **lunes 21 de diciembre de 2026** y una duración estimada de **34.5 horas cronológicas** *(detalladas en el plan técnico y cronograma adjunto)*, el proyecto comprende los siguientes componentes:
+Con fecha de inicio propuesta para el **lunes 21 de diciembre de 2026** y una duración estimada de **36 horas cronológicas** *(detalladas en el plan técnico y cronograma adjunto)*, el proyecto comprende los siguientes componentes:
 
 1. **Capacitación al Personal Administrativo en IA Generativa aplicada al Marketing Educativo:** Creación de textos publicitarios, piezas visuales, guiones cortos y estrategias de atención en redes sociales y WhatsApp *(horario tentativo propuesto: **6:00 p. m. a 7:00 p. m.**, sesiones de 1 hora, sujeto a coordinación con Dirección/Gerencia)*.
 2. **Capacitación en Ciberseguridad y Buenas Prácticas Digitales:** Protección de cuentas institucionales, prevención de estafas digitales (*phishing*, verificación de pagos), privacidad de datos al usar IA y copias de seguridad *(incluida dentro del ciclo de sesiones para el personal administrativo)*.
