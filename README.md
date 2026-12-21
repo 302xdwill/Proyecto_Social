@@ -26,7 +26,7 @@ Proyecto de Apoyo Social y Transferencia Tecnológica desarrollado para el **CET
 2. **Ciberseguridad y Buenas Prácticas Digitales** *(Personal Administrativo)*
    * Protección de cuentas institucionales (2FA), prevención de *phishing* y verificación de pagos digitales, privacidad de datos con IA y respaldos.
 3. **Automatización de Atención al Cliente — Versión Beta**
-   * Arquitectura basada en **n8n**, **Google Gemini API**, **WhatsApp Business Platform (Cloud API)** y registro de prospectos en **Google Sheets / Supabase**.
+   * Arquitectura basada en **n8n Community**, **Evolution API**, **Google Gemini API (`gemini-4-hydrogen`)**, **PostgreSQL + Redis** (Docker / **Railway**) y registro de prospectos en **Google Sheets**.
 4. **Capacitación a Estudiantes (*Operador de Computadoras*)**
    * Taller práctico de **Diseño y Publicación de Páginas Web Modernas con IA** en **3 sesiones de 1.5 h**, siguiendo el ciclo de vida web: **Planificación → Desarrollo → Despliegue**.
 
@@ -50,4 +50,10 @@ Proyecto Social/
 
 * [Carta de Presentación y Aceptación](01_Gestion_Formal/Carta_Presentacion_y_Aceptacion_CETPRO_Crear.md)
 * [Plan Detallado, Cronograma y Arquitectura Tecnológica](02_Plan_y_Propuesta/Plan_Detallado_Cronograma_y_Arquitectura.md)
+* [Arquitectura Técnica, Flujo del Agente IA y Roles](05_Automatizacion_y_Producto/Arquitectura_Flujo_y_Roles_Beta.md)
 * [Propuesta Inicial del Proyecto](02_Plan_y_Propuesta/Propuesta_Proyecto_CETPRO_Crear.md)
+
+## Ramas del Repositorio
+* `main`: Documentación oficial y versión estable.
+* `beta`: Rama de integración para unir los prototipos del equipo.
+* `feat/william-ia`, `feat/nelson-n8n`, `feat/pawel-qa`: Ramas individuales de desarrollo.

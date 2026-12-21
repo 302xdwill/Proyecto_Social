@@ -1,0 +1,17 @@
+# Variables de entorno y credenciales (NUNCA subir a GitHub)
+.env
+.env.*
+!.env.example
+
+# Volúmenes locales de Docker / bases de datos
+postgres_data/
+redis_data/
+evolution_instances/
+n8n_data/
+
+# Dependencias y temporales
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db

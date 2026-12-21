@@ -54,9 +54,9 @@ Por medio de la presente, Dirección del **CETPRO CREAR** da por recibida la Car
 
 <br>
 
-| | |
-| :--- | :--- |
-| **Firma y Sello:** | __________________________________________________ |
-| **Nombre y Cargo:** | **Fredy Yanqui Charca** — Director del CETPRO CREAR |
-| **Fecha de aceptación:** | ____ / ____ / 2026 |
+|                                         |                                                                                                          |
+| :-------------------------------------- | :------------------------------------------------------------------------------------------------------- |
+| **Firma y Sello:**                      | __________________________________________________                                                       |
+| **Nombre y Cargo:**                     | **Fredy Yanqui Charca** — Director del CETPRO CREAR                                                      |
+| **Fecha de aceptación:**                | ____ / ____ / 2026                                                                                       |
 | **Observaciones / Horarios aprobados:** | __________________________________________________<br>__________________________________________________ |
