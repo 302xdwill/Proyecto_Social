@@ -1,0 +1,121 @@
+{
+  "name": "Tool — Guardar Prospecto CETPRO (Pawel)",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            { "name": "telefono", "type": "string" },
+            { "name": "nombre", "type": "string" },
+            { "name": "carrera_interes", "type": "string" },
+            { "name": "turno_preferido", "type": "string" },
+            { "name": "estado", "type": "string" },
+            { "name": "notas", "type": "string" }
+          ]
+        }
+      },
+      "id": "gp-0001-trigger",
+      "name": "When Executed by Another Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const input = $input.first().json;\nconst cleanPhone = String(input.telefono || '').replace(/\\D/g, '');\nconst nowLima = new Date().toLocaleString('es-PE', {\n  timeZone: 'America/Lima',\n  year: 'numeric',\n  month: '2-digit',\n  day: '2-digit',\n  hour: '2-digit',\n  minute: '2-digit'\n});\n\nreturn [{\n  json: {\n    telefono: cleanPhone || 'SIN_NUMERO',\n    nombre: (input.nombre || 'Por confirmar').trim(),\n    carrera_interes: (input.carrera_interes || 'Consulta general').trim(),\n    turno_preferido: (input.turno_preferido || 'Por definir').trim(),\n    estado: (input.estado || 'Interesado').trim(),\n    notas: (input.notas || '').trim().slice(0, 400),\n    ultima_actualizacion: nowLima,\n    canal: 'WhatsApp Bot Beta'\n  }\n}];"
+      },
+      "id": "gp-0002-normalize",
+      "name": "Normalizar Datos Prospecto",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "={{ $env.GOOGLE_SHEET_ID }}",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "={{ $env.GOOGLE_SHEET_TAB || 'Prospectos' }}",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "telefono": "={{ $json.telefono }}",
+            "nombre": "={{ $json.nombre }}",
+            "carrera_interes": "={{ $json.carrera_interes }}",
+            "turno_preferido": "={{ $json.turno_preferido }}",
+            "estado": "={{ $json.estado }}",
+            "notas": "={{ $json.notas }}",
+            "ultima_actualizacion": "={{ $json.ultima_actualizacion }}",
+            "canal": "={{ $json.canal }}"
+          },
+          "matchingColumns": [
+            "telefono"
+          ],
+          "schema": [
+            { "id": "telefono", "displayName": "telefono", "type": "string", "defaultMatch": true, "canBeUsedToMatch": true },
+            { "id": "nombre", "displayName": "nombre", "type": "string" },
+            { "id": "carrera_interes", "displayName": "carrera_interes", "type": "string" },
+            { "id": "turno_preferido", "displayName": "turno_preferido", "type": "string" },
+            { "id": "estado", "displayName": "estado", "type": "string" },
+            { "id": "notas", "displayName": "notas", "type": "string" },
+            { "id": "ultima_actualizacion", "displayName": "ultima_actualizacion", "type": "string" },
+            { "id": "canal", "displayName": "canal", "type": "string" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "gp-0003-sheets",
+      "name": "Google Sheets — Upsert Prospecto",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [700, 300],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "CONFIGURAR_CREDENCIAL_GOOGLE_SHEETS",
+          "name": "Google Sheets CETPRO"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const d = $('Normalizar Datos Prospecto').first().json;\nreturn [{\n  json: {\n    ok: true,\n    mensaje: `Prospecto ${d.nombre} (${d.telefono}) guardado/actualizado en Google Sheets con estado '${d.estado}'.`\n  }\n}];"
+      },
+      "id": "gp-0004-return",
+      "name": "Respuesta Tool",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [940, 300]
+    }
+  ],
+  "connections": {
+    "When Executed by Another Workflow": {
+      "main": [
+        [{ "node": "Normalizar Datos Prospecto", "type": "main", "index": 0 }]
+      ]
+    },
+    "Normalizar Datos Prospecto": {
+      "main": [
+        [{ "node": "Google Sheets — Upsert Prospecto", "type": "main", "index": 0 }]
+      ]
+    },
+    "Google Sheets — Upsert Prospecto": {
+      "main": [
+        [{ "node": "Respuesta Tool", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Lima"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
